@@ -19,11 +19,27 @@ By default, Windows does not enable these features. You only need to do this onc
 - Turn on Virtual Machine Platform
 - Turn on Windows Subsystem for Linux (WSL)
 
-1. Run Window PowerShell with administrator mode, to enable Virtual Machine Platform
+1. Open Windows PowerShell as an administrator and run the following command to enable the Virtual Machine Platform:
 ```
 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
 ```
-2. Enable Windows Subsystem for Linux Feature
+2. Run the following command to enable the Windows Subsystem for Linux feature:
 ```
 dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
 ```
+3. Once both features are enabled successfully, reboot your computer:
+```
+Restart-Computer
+```
+4. After Windows reboots, open Windows PowerShell as an administrator again and run:
+```
+# Install Ubuntu on wsl
+wsl --install -d Ubuntu
+```
+5. Execute this command to ensure wsl installed and running in version2
+```
+wsl -l -v
+# Output should be running:
+# NAME        STATE           VERSION
+# * Ubuntu    Running
+``` 
