@@ -18,3 +18,12 @@ Windows users can use the lightweight Linux environment (WSL) to seamlessly run 
 By default, Windows does not enable these features. You only need to do this once:
 - Turn on Virtual Machine Platform
 - Turn on Windows Subsystem for Linux (WSL)
+
+1. Run Window PowerShell with administrator mode, to enable Virtual Machine Platform
+```
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+```
+2. Enable Windows Subsystem for Linux Feature
+```
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+```
