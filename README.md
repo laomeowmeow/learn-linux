@@ -53,3 +53,8 @@ Understanding the Linux directory structure is essential for efficient system ma
 - Better Security
 - Cross-Platform Knowledge
 - Efficient Automation
+
+## Core Directory Explanation
+| Directory | Purpose |
+| --- | --- |
+| / | Root directory, the top-level starting point of the entire filesystem. |
