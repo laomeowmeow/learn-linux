@@ -33,12 +33,11 @@ projects  tutorials
 drwxr-xr-x  4 laomeow-wsl laomeow-wsl 4096 Dec 19 16:10 projects
 drwxr-xr-x  3 laomeow-wsl laomeow-wsl 4096 Dec 21 22:16 tutorials
 
-# Use ls or ls -la followed by a directory name: ls -la
+# Use ls or ls -la followed by a directory name: ls -la <directory name>
 # This speeds up navigating to a directory and listing its contents
 /home/username:~$ ls -la projects
 
 # Output
-drwxr-xr-x  9 laomeow-wsl laomeow-wsl 4096 Dec 21 13:33 ishou_project
 drwxr-xr-x  8 laomeow-wsl laomeow-wsl 4096 Dec 18 19:56 nextjs_project
 ```
 <mark>Please review LINUX_FILE_SYSTEM_PERMISSION.md to better understand Linux filesystem permissions</mark>
