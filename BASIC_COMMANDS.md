@@ -31,3 +31,4 @@ projects  tutorials
 drwxr-xr-x  4 laomeow-wsl laomeow-wsl 4096 Dec 19 16:10 projects
 drwxr-xr-x  3 laomeow-wsl laomeow-wsl 4096 Dec 21 22:16 tutorials
 ```
+<mark>Please review FILE_SYSTEM.md to better understand Linux filesystem permissions</mark>
