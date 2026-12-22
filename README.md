@@ -31,7 +31,7 @@ dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux 
 ```
 Restart-Computer
 ```
-4. After Windows reboots, open Windows PowerShell as an administrator again and run:
+4. After Windows reboots, open Windows PowerShell as an administrator again and run to install Ubuntu:
 ```
 # Install Ubuntu on wsl
 wsl --install -d Ubuntu
