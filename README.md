@@ -46,7 +46,7 @@ wsl -l -v
 # Learn & Understand Linux Directory
 Understanding the Linux directory structure is essential for efficient system management, troubleshooting, configuration, and security.
 
-## Key Benefits
+### Key Benefits
 - Faster Troubleshooting
 - Easy Configuration
 - Storage Management
@@ -59,3 +59,4 @@ Understanding the Linux directory structure is essential for efficient system ma
 | --- | --- |
 | / | Root directory, the top-level starting point of the entire filesystem. |
 | /home | User personal directory |
+| /root | The administrator's (root user's) home directory. Restricted to root access by default to protect sensitive administrative files |
