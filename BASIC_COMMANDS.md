@@ -8,6 +8,7 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | whoami | Prints the effective username of the currently active user in current terminal session |
 | ls | Lists files and directories in your current location (prefer to use ls -la to show hidden files and permissions) |
 
+### A playground with sample Linux commands and outputs
 ```
 # Using command: pwd
 /home/username:~$ pwd
