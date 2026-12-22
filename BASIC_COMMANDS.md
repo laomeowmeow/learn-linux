@@ -11,42 +11,50 @@ This repository contains a cheat sheet of essential Linux commands and their use
 
 ### A playground with sample Linux commands and outputs
 ```
-# Using command: pwd
+# Use command: pwd
 /home/username:~$ pwd
 # Output
 /home/username
 ```
 ```
-# Using command: whoami
+# Use command: whoami
 /home/username:~$ whoami
 # Output
 username
 ```
 ```
-# Using command: ls
+# Use command: ls
 /home/username:~$ ls
 # Output directories or files that in the /home/username
 projects  tutorials
 
-# Using command: ls -la
+# Use command: ls -la
 /home/username:~$ ls -la
 drwxr-xr-x  4 laomeow-wsl laomeow-wsl 4096 Dec 19 16:10 projects
 drwxr-xr-x  3 laomeow-wsl laomeow-wsl 4096 Dec 21 22:16 tutorials
+
+# Use ls or ls -la followed by a directory name: ls -la
+# This speeds up navigating to a directory and listing its contents
+/home/username:~$ ls -la projects
+
+# Output
+drwxr-xr-x  9 laomeow-wsl laomeow-wsl 4096 Dec 21 13:33 ishou_project
+drwxr-xr-x  8 laomeow-wsl laomeow-wsl 4096 Dec 18 19:56 nextjs_project
 ```
 <mark>Please review LINUX_FILE_SYSTEM_PERMISSION.md to better understand Linux filesystem permissions</mark>
 
 ```
-# Using command: cd
+# Use command: cd
 /home/username:~$ cd projects
 # Output
 /home/username:~/projects$
 
-# Using command: cd ..
+# Use command: cd ..
 /home/username:~/projects$ cd ..
 # Output
 /home/username:~$
 
-# Using command: cd ~
+# Use command: cd ~
 /home/username:~/projects$ cd ~ # instead of use cd /home/username
 # Output
 /home/username:~$
