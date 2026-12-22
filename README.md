@@ -61,3 +61,16 @@ Understanding the Linux directory structure is essential for efficient system ma
 | /home | User personal directory |
 | /root | The administrator's (root user's) home directory. Restricted to root access by default to protect sensitive administrative files |
 | /etc | System configuration. Holds editable, system-wide text configuration files |
+| /var | A directory for files whose contents change or grow while the system is running—mainly logs, persistent app and database state, caches, spools, temporary files, and (by convention on some distros) web content |
+| /bin | A directory that contains everyday executable commands (binaries and scripts) |
+| /sbin | A directory that contains admin/maintenance commands |
+| /usr | User programs & read-only data. Houses the bulk of installed software, libraries, and documentation |
+| /lib | A directory that serves as the shared parts bin for Linux programs. Think of a command in /bin as a coffee maker—it still needs power cords, filters, and spare gaskets from /lib to actually work |
+| /opt | Optional third-party software. Self-contained add-on applications not managed by the OS package manager |
+| /mnt & /media | Mount points. Directories where secondary drives and external storage are attached |
+| /boot | Mount points. Directories where secondary drives and external storage are attached | Bootloader & kernel. Static files required to start the operating system |
+| /dev | A directory that stores plug-in files that let programs send data to and from your hardware. They act as helper interfaces (or bridges) between programs and hardware |
+| /proc | A virtual directory that stores live system status and running process files |
+| /sys | A virtual directory that acts as an organized hardware inventory, showing device details, drivers, and live settings |
+| /tmp & /run | Temporary & runtime files. Volatile storage cleared automatically on reboot |
+| /srv | A directory that stores data files served by your system to outside users (like websites, shared network folders, or Git repositories) |
