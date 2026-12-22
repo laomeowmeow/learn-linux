@@ -7,6 +7,7 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | pwd | Prints your current working directory (the CLI equivalent of looking at the address bar in a GUI) |
 | whoami | Prints the effective username of the currently active user in current terminal session |
 | ls | Lists files and directories in your current location (prefer to use ls -la to show hidden files and permissions) |
+| cd | Change your current directory: use cd .. to go up one level, cd ~ go to home directory |
 
 ### A playground with sample Linux commands and outputs
 ```
@@ -33,3 +34,20 @@ drwxr-xr-x  4 laomeow-wsl laomeow-wsl 4096 Dec 19 16:10 projects
 drwxr-xr-x  3 laomeow-wsl laomeow-wsl 4096 Dec 21 22:16 tutorials
 ```
 <mark>Please review LINUX_FILE_SYSTEM_PERMISSION.md to better understand Linux filesystem permissions</mark>
+
+```
+# Using command: cd
+/home/username:~$ cd projects
+# Output
+/home/username:~/projects$
+
+# Using command: cd ..
+/home/username:~/projects$ cd ..
+# Output
+/home/username:~$
+
+# Using command: cd ~
+/home/username:~/projects$ cd ~ # instead of use cd /home/username
+# Output
+/home/username:~$
+```
