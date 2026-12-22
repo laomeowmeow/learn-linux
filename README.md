@@ -76,4 +76,4 @@ Understanding the Linux directory structure is essential for efficient system ma
 | /srv | A directory that stores data files served by your system to outside users (like websites, shared network folders, or Git repositories) |
 
 ## Sharing Topics
-* [Getting Started](BASIC_COMMANDS.md)
+* [Basic Commands](BASIC_COMMANDS.md)
