@@ -61,4 +61,7 @@ Understanding the Linux directory structure is essential for efficient system ma
 | /home | User personal directory |
 | /root | The administrator's (root user's) home directory. Restricted to root access by default to protect sensitive administrative files |
 | /etc | System configuration. Holds editable, system-wide text configuration files |
-| --- | --- |
+| /var | A directory for files whose contents change or grow while the system is running—mainly logs, persistent app and database state, caches, spools, temporary files, and (by convention on some distros) web content |
+| /bin | A directory that contains everyday executable commands (binaries and scripts) |
+| /sbin | A directory that contains admin/maintenance commands |
+| /usr | User programs & read-only data. Houses the bulk of installed software, libraries, and documentation |
