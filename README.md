@@ -65,3 +65,6 @@ Understanding the Linux directory structure is essential for efficient system ma
 | /bin | A directory that contains everyday executable commands (binaries and scripts) |
 | /sbin | A directory that contains admin/maintenance commands |
 | /usr | User programs & read-only data. Houses the bulk of installed software, libraries, and documentation |
+| /lib | A directory that serves as the shared parts bin for Linux programs. Think of a command in /bin as a coffee maker—it still needs power cords, filters, and spare gaskets from /lib to actually work |
+| /opt | Optional third-party software. Self-contained add-on applications not managed by the OS package manager |
+| /mnt & /media | Mount points. Directories where secondary drives and external storage are attached |
