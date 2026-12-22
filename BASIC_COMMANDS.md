@@ -20,3 +20,14 @@ This repository contains a cheat sheet of essential Linux commands and their use
 # Output
 username
 ```
+```
+# Using command: ls
+/home/username:~$ ls
+# Output directories or files that in the /home/username
+projects  tutorials
+
+# Using command: ls -la
+/home/username:~$ ls -la
+drwxr-xr-x  4 laomeow-wsl laomeow-wsl 4096 Dec 19 16:10 projects
+drwxr-xr-x  3 laomeow-wsl laomeow-wsl 4096 Dec 21 22:16 tutorials
+```
