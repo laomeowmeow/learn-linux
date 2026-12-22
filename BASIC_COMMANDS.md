@@ -5,16 +5,17 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | Command | Use case and purpose |
 | --- | --- |
 | pwd | Prints your current working directory (the CLI equivalent of looking at the address bar in a GUI) |
+| whoami | Prints the effective username of the currently active user in current terminal session |
+
+
 ```
+# Using command: pwd
 /home/username:~$ pwd
 # Output
 /home/username
 ```
-
-| Command | Use case and purpose |
-| --- | --- |
-| whoami | Prints the effective username of the currently active user in current terminal session |
 ```
+# Using command: whoami
 /home/username:~$ whoami
 # Output
 username
