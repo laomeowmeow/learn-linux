@@ -5,10 +5,10 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | Command | Use case and purpose |
 | --- | --- | --- |
 | pwd | Prints your current working directory (the CLI equivalent of looking at the address bar in a GUI) |
+```
+/home/username:~$ pwd
 
-| execute command |
-| /home/username:~$ pwd |
-| Output |
-| --- |
-| /home/username |
+# Output
+/home/username
+```
 
