@@ -74,3 +74,6 @@ Understanding the Linux directory structure is essential for efficient system ma
 | /sys | A virtual directory that acts as an organized hardware inventory, showing device details, drivers, and live settings |
 | /tmp & /run | Temporary & runtime files. Volatile storage cleared automatically on reboot |
 | /srv | A directory that stores data files served by your system to outside users (like websites, shared network folders, or Git repositories) |
+
+## Sharing Topics
+* [Basic Commands](BASIC_COMMANDS.md)
