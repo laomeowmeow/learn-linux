@@ -68,3 +68,5 @@ Understanding the Linux directory structure is essential for efficient system ma
 | /lib | A directory that serves as the shared parts bin for Linux programs. Think of a command in /bin as a coffee maker—it still needs power cords, filters, and spare gaskets from /lib to actually work |
 | /opt | Optional third-party software. Self-contained add-on applications not managed by the OS package manager |
 | /mnt & /media | Mount points. Directories where secondary drives and external storage are attached |
+| /boot | Mount points. Directories where secondary drives and external storage are attached | Bootloader & kernel. Static files required to start the operating system |
+| /dev | A directory that stores plug-in files that let programs send data to and from your hardware. They act as helper interfaces (or bridges) between programs and hardware |
