@@ -72,3 +72,5 @@ Understanding the Linux directory structure is essential for efficient system ma
 | /dev | A directory that stores plug-in files that let programs send data to and from your hardware. They act as helper interfaces (or bridges) between programs and hardware |
 | /proc | A virtual directory that stores live system status and running process files |
 | /sys | A virtual directory that acts as an organized hardware inventory, showing device details, drivers, and live settings |
+| /tmp & /run | Temporary & runtime files. Volatile storage cleared automatically on reboot |
+| /srv | A directory that stores data files served by your system to outside users (like websites, shared network folders, or Git repositories) |
