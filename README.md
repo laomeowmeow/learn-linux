@@ -61,3 +61,4 @@ Understanding the Linux directory structure is essential for efficient system ma
 | /home | User personal directory |
 | /root | The administrator's (root user's) home directory. Restricted to root access by default to protect sensitive administrative files |
 | /etc | System configuration. Holds editable, system-wide text configuration files |
+| --- | --- |
