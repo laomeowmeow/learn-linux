@@ -30,5 +30,17 @@ In this file, we will learn how to create and remove a single file and multiple 
 /home/username:~$ rm myFile_a.txt myFile_b.txt myFile_c.txt
 ```
 
+**Uses brace expansion to create numbered files**
+```
+/home/username:~$ touch myFile_{1..5}.txt
+/home/username:~$ ls -la
+
+# Output
+-rw-r--r--  1 username group    0 Dec 23 16:08 myFile_1.txt
+-rw-r--r--  1 username group    0 Dec 23 16:08 myFile_2.txt
+-rw-r--r--  1 username group    0 Dec 23 16:08 myFile_3.txt
+-rw-r--r--  1 username group    0 Dec 23 16:08 myFile_4.txt
+-rw-r--r--  1 username group    0 Dec 23 16:08 myFile_5.txt
+```
 
 [Back to Basic Commands](basic_commands.md)
