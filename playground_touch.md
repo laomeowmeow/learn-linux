@@ -43,4 +43,10 @@ In this file, we will learn how to create and remove a single file and multiple 
 -rw-r--r--  1 username group    0 Dec 23 16:08 myFile_5.txt
 ```
 
+**Use confirmation to delete file**
+```
+# It is strongly recommended to use a confirmation prompt before deleting files to prevent accidental deletion
+/home/username:~$ rm -i myFile.txt
+```
+
 [Back to Basic Commands](basic_commands.md)
