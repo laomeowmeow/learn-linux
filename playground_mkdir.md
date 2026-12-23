@@ -1,7 +1,7 @@
 # Playground - mkdir command
 In this file, we will learn how to create a single directory, nested directories, or multiple directories using a one-line command
 
-**Create a single director***
+**Create a single director**
 ```
 # Use command: mkdir
 /home/username:~$ mkdir myFirstDirectory
@@ -11,7 +11,7 @@ In this file, we will learn how to create a single directory, nested directories
 drwxr-xr-x  2 username group 4096 Dec 23 13:19 myFirstDirectory
 ```
 
-**Create nested directories***
+**Create nested directories**
 ```
 # Use command: mkdir -p
 # -p stands for --parents
@@ -24,7 +24,7 @@ drwxr-x--- 17 username group 4096 Dec 23 13:23 ..
 drwxr-xr-x  2 username group 4096 Dec 23 13:23 mySubDirectory1
 ```
 
-**Create three separate directories***
+**Create three separate directories**
 ```
 # Use command: mkdir folder1 folder2 folder3
 /home/username:~$ mkdir project1 project2 project3
