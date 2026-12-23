@@ -8,6 +8,7 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | whoami | Prints the effective username of the currently active user in current terminal session |
 | ls | Lists files and directories in your current location (prefer to use ls -la to show hidden files and permissions) |
 | cd | Change your current directory: use cd .. to go up one level, cd ~ go to home directory |
+| mkdir | Create a new directory [MKDIR PLAYGROUD](palyground_mkdir.md)  |
 
 ### A playground with sample Linux commands and outputs
 ```
@@ -30,15 +31,15 @@ projects  tutorials
 
 # Use command: ls -la
 /home/username:~$ ls -la
-drwxr-xr-x  4 laomeow-wsl laomeow-wsl 4096 Dec 19 16:10 projects
-drwxr-xr-x  3 laomeow-wsl laomeow-wsl 4096 Dec 21 22:16 tutorials
+drwxr-xr-x  4 username username 4096 Dec 19 16:10 projects
+drwxr-xr-x  3 username username 4096 Dec 21 22:16 tutorials
 
 # Use ls or ls -la followed by a directory name: ls -la <directory name>
 # This speeds up navigating to a directory and listing its contents
 /home/username:~$ ls -la projects
 
 # Output
-drwxr-xr-x  8 laomeow-wsl laomeow-wsl 4096 Dec 18 19:56 nextjs_project
+drwxr-xr-x  8 username username 4096 Dec 18 19:56 nextjs_project
 ```
 <mark>Please review LINUX_FILE_SYSTEM_PERMISSION.md to better understand Linux filesystem permissions</mark>
 

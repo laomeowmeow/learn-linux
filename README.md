@@ -77,3 +77,4 @@ Understanding the Linux directory structure is essential for efficient system ma
 
 ## Sharing Topics
 * [Basic Commands](BASIC_COMMANDS.md)
+* [File system Permission](LINUX_FILE_SYSTEM_PERMISSION.md)
