@@ -27,6 +27,7 @@ drwxr-xr-x  2 username group 4096 Dec 23 13:23 mySubDirectory1
 **Create three separate directories**
 ```
 # Use command: mkdir folder1 folder2 folder3
+# Do not input comma end of the directory name
 /home/username:~$ mkdir project1 project2 project3
 /home/username:~$ ls -la
 
