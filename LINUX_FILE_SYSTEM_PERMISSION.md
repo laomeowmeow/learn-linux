@@ -31,6 +31,10 @@ Let's run ls -la, your terminal displays a 10-character string at the start of e
 9. Directory or Filename
 
 ## Permission Types & Octal Values
+Each triad uses three permission flags, which also map to numeric (octal) values:
 | Symbol | Name | Value | Meaning |
 | --- | --- | --- | --- |
+| r | Read | 4 | List (ls), View or copy file contents |
+| w | Write | 2 | Create, rename, or delete files contents |
+| x | Execute | 1 | Run the file as a program or script |
 | - | None | 0 | Permission is denied |
