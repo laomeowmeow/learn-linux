@@ -10,7 +10,7 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | cd | Change your current directory: use cd .. to go up one level, cd ~ go to home directory |
 | mkdir | Create a new directory - [Make directory Playground](playground_mkdir.md) |
 | rm or rmdir <name> | Remove file/ directory or deletes an empty directory - [Remove directory Playground](playground_rmdir.md) |
-| touch | Create a new file - [Create file Playground](playground_touch.md) |
+| touch and rm | Create a new file - [Create & Remove file Playground](playground_touch.md) |
 
 ### A playground with sample Linux commands and outputs
 ```

@@ -1,4 +1,4 @@
-**[Back to Basic Commands](basic_commands.md)**
+[Back to Basic Commands](basic_commands.md)
 
 # Playground - mkdir command
 In this file, we will learn how to create a single directory, nested directories, or multiple directories using a one-line command
