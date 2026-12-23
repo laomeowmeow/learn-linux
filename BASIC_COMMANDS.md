@@ -8,7 +8,7 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | whoami | Prints the effective username of the currently active user in current terminal session |
 | ls | Lists files and directories in your current location (prefer to use ls -la to show hidden files and permissions) |
 | cd | Change your current directory: use cd .. to go up one level, cd ~ go to home directory |
-| mkdir | Create a new directory [MKDIR PLAYGROUD](palyground_mkdir.md)  |
+| mkdir | Create a new directory - [MKDIR PLAYGROUD](playground_mkdir.md)  |
 
 ### A playground with sample Linux commands and outputs
 ```
