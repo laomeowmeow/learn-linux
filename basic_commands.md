@@ -11,6 +11,7 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | mkdir | Create a new directory - [Make directory Playground](playground_mkdir.md) |
 | rmdir and rm <name> | Remove file/ directory or deletes an empty directory - [Remove directory Playground](playground_rmdir.md) |
 | touch and rm | Create a new file - [Create & Remove file Playground](playground_touch.md) |
+| cp | Copy command duplicates files and directories from a source location to a destination without removing the original - [Copy file or directory Playground](playground_cp.md) |
 
 ### A playground with sample Linux commands and outputs
 ```
