@@ -8,6 +8,18 @@ Think of a variable as a container that stores your data. When you need to use i
 
 ### Playground with varriable
 ```
-# Define a variable and store in the memory
+# Define a variable and store in the memory and call the stored data to print on Terminal
+/home/username:~$ my_first_varaible="Hello World"
+
+# Use echo command to print stored varaible
+/home/username:~$ echo $my_first_varaible
+
+Expected output:
+Hello World
+
+# Now let's play with the stored variable and concatenate it with a fun description
+/home/username:~$ echo $my_first_varaible is my first stored varaible
+/home/username:~$ 
+/home/username:~$ 
 /home/username:~$ 
 ```
