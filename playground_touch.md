@@ -49,4 +49,6 @@ In this file, we will learn how to create and remove a single file and multiple 
 /home/username:~$ rm -i myFile.txt
 ```
 
+<mark>You can learn more about the touch command by reading the manual with this command: man touch</mark>
+
 [Back to Basic Commands](basic_commands.md)
