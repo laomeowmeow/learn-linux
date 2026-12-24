@@ -15,7 +15,7 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | mv | Moves or renames a file or directory - [Move or rename file or directory Playground](playground_mv.md) |
 | cat | View contents in terminal - [Cat Playground](playground_cat.md) |
 | sudo | Run command with administrator privilage |
-| 
+| | |
 
 ### A playground with sample Linux commands and outputs
 ```
