@@ -15,6 +15,7 @@ Linux is a multi-user system where every account, background service, and runnin
 | whoami | Explain before in basic commands - Prints the effective username of the currently active user in current terminal session |
 | id | Displays a user's numeric User ID (UID), primary Group ID (GID), and all supplementary group memberships. |
 | groups | Displays the names of all groups a user belongs to (collections of user accounts that share common access permissions). |
+| sudo adduser | Create a new user |
 | | |
 
 ### Playground with identity command
@@ -58,11 +59,13 @@ uid=1000(username) gid=1000(username) groups=1000(group_name),4(adm),24(cdrom),2
 ## Manage User Account
 ### How to add user?
 ```
-# Use command: sudo adduser
+# Use command: sudo adduser <username>
 # We need administrator privileges to add a user, so we use the sudo command
 /home/username:~$ sudo adduser newuser # newuser is username to create
+
 # Return prompt: enter administrator password:
 [sudo: authenticate] Password:
+
 # Return prompt: enter password for new user
 New password:
 Retype new password:
