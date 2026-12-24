@@ -9,18 +9,37 @@ In this file, we will learn how to copy file or directory without remove origina
 # If you have been following the playground, you should now be comfortable using basic commands.
 # Here, I will introduce the concept of combining commands, which lets you combine and execute two or more commands in a single line.
 
-# Create a sample text file and name it as origin_file.txt to practice and use list command to verify file is created
+# 1. Create a sample text file and name it as origin_file.txt to practice and use list command to verify file is created
 /home/username:~$ touch origin_file.txt && ls -la
 
 # Output
 -rw-r--r--  1 username group    0 Dec 23 16:04 origin_file.txt
 
-# Copy and duplicate file
+# 2. Copy and duplicate file
 /home/username:~$ cp origin_file.txt duplicated_file.txt && ls -la
 
 # Output
 -rw-r--r--  1 username group    0 Dec 23 16:04 origin_file.txt
 -rw-r--r--  1 username group    0 Dec 23 16:05 duplicated_file.txt
+```
+
+**Copy a file from current file locatiion to other location**
+```
+# Use command: cp <origin_file> location2/<filename>
+# Note that this command does not copy to location that not exist
+/home/username:~$ cp origin_file.txt location2/origin_file.txt && ls -la location2
+
+# Output
+-rw-r--r--  1 username group    0 Dec 23 16:05 .
+-rw-r--r--  1 username group    0 Dec 23 16:06 ..
+-rw-r--r--  1 username group    0 Dec 23 16:06 origin_file.txt
+```
+
+# Try to use -i interactive, prompts before overwriting an existing destination file 
+```
+/home/username:~$ cp -i origin_file.txt duplicated_file.txt
+# If file already existed, will prompt to ask overwrite
+cp: overwrite 'duplicated_file.txt'?
 ```
 
 [Back to Basic Commands](basic_commands.md)
