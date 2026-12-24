@@ -50,6 +50,15 @@ drwxr-xr-x  2 username group 4096 Dec 23 13:32 project2
 drwxr-xr-x  2 username group 4096 Dec 23 13:32 project3
 ```
 
+**Use find command to search file or directory**
+```
+# Placing * in front of text (a prefix wildcard) matches anything ending with those characters
+/home/username:~$ find */sample_1.txt
+
+# To "find anything that matches 'sample' in the current directory
+/home/username:~$ find . -name "*sample_*"
+```
+
 <mark>You can learn more about the mkdir command by reading the manual with this command: man mkdir</mark>
 
 [Back to Basic Commands](basic_commands.md)

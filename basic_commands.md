@@ -12,6 +12,7 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | rmdir and rm <name> | Remove file/ directory or deletes an empty directory - [Remove directory Playground](playground_rmdir.md) |
 | touch and rm | Create a new file - [Create & Remove file Playground](playground_touch.md) |
 | cp | Copy command duplicates files and directories from a source location to a destination without removing the original - [Copy file or directory Playground](playground_cp.md) |
+| cat | View contents in terminal - [Cat Playground](playground_cat.md) |
 
 ### A playground with sample Linux commands and outputs
 ```
@@ -43,6 +44,12 @@ drwxr-xr-x  3 username username 4096 Dec 21 22:16 tutorials
 
 # Output
 drwxr-xr-x  8 username username 4096 Dec 18 19:56 nextjs_project
+```
+
+```
+# Use command: ls -la | less
+# View output one page at a time with less and scroll to the end
+/home/username:~$ ls -la | less
 ```
 <mark>Please review LINUX_FILE_SYSTEM_PERMISSION.md to better understand Linux filesystem permissions</mark>
 
