@@ -42,3 +42,7 @@ bash
 # Prompts you before deleting each item inside a non-empty directory
 /home/username:~$ rm -ri parentDirectory
 ```
+
+<mark>You can learn more about the rmdir command by reading the manual with this command: man rmdir</mark>
+
+[Back to Basic Commands](basic_commands.md)

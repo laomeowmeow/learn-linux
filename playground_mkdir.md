@@ -50,4 +50,6 @@ drwxr-xr-x  2 username group 4096 Dec 23 13:32 project2
 drwxr-xr-x  2 username group 4096 Dec 23 13:32 project3
 ```
 
+<mark>You can learn more about the mkdir command by reading the manual with this command: man mkdir</mark>
+
 [Back to Basic Commands](basic_commands.md)
