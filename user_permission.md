@@ -1,3 +1,5 @@
+[Back to README.md](README.md)
+
 # Users and Permission
 Linux is a multi-user system where every account, background service, and running process has an identity, and file permissions decide who can read, change, or run what
 
@@ -45,3 +47,5 @@ uid=1000(username) gid=1000(username) groups=1000(group_name),4(adm),24(cdrom),2
 | 46(plugdev) | Removable Devices: Lets you mount and access external USB drives, SD cards, and cameras on desktop setups |
 | 100(users) | Standard Users: A general shared group for regular non-system user accounts |
 | | |
+
+[Back to README.md](README.md)
