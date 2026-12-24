@@ -19,6 +19,13 @@ Linux is a multi-user system where every account, background service, and runnin
 
 ### Playground with identity command
 
+### Use command: group
+```
+/home/username:~$ Group
+Output:
+group_name adm cdrom sudo dip plugdev users
+```
+
 ### Use command: whoami and id
 ```
 # Who is the current user? 
@@ -28,7 +35,7 @@ Linux is a multi-user system where every account, background service, and runnin
 # Output:
 <your username>
 
-# Find your id
+# Read your id
 /home/username:~$ id
 
 # Output:
@@ -47,5 +54,64 @@ uid=1000(username) gid=1000(username) groups=1000(group_name),4(adm),24(cdrom),2
 | 46(plugdev) | Removable Devices: Lets you mount and access external USB drives, SD cards, and cameras on desktop setups |
 | 100(users) | Standard Users: A general shared group for regular non-system user accounts |
 | | |
+
+## Manage User Account
+### How to add user?
+```
+# Use command: sudo adduser
+# We need administrator privileges to add a user, so we use the sudo command
+/home/username:~$ sudo adduser newuser # newuser is username to create
+# Return prompt: enter administrator password:
+[sudo: authenticate] Password:
+# Return prompt: enter password for new user
+New password:
+Retype new password:
+
+# Return prompt after password update sucessful:
+# Give Full name to a new user
+passwd: password updated successfully
+Changing the user information for laomeow
+Enter the new value, or press ENTER for the default
+        Full Name []:
+
+# Option for Room Number
+# Room Number is just free-text metadata inside the GECOS (comment) field of /etc/passwd
+
+# Return prompt: Press enter to ignore room number
+passwd: password updated successfully
+Changing the user information for laomeow
+Enter the new value, or press ENTER for the default
+        Full Name []: Vincent Niew
+        Room Number []:
+
+# Return prompt: Work Phone and Home Phone, are optional information. Leave blank and enter to ignore
+        Work Phone []:
+        Home Phone []:
+
+# Return prompt: Other, is optional free-text note for that account's GECOS comment. Leave blank and enter to ignore
+        Other []:
+
+# Return prompt for information confirmation: enter Y and enter
+Is the information correct? [Y/n]
+
+# Verify account creation: Run ls /home to confirm the new user's directory exists (accessing its contents requires sudo or switching to that user)
+/home/username:~$ ls -la /home
+```
+
+### How to login? 
+```
+# Use command: su - <username>
+/home/username:~$ sudo - username
+# Enter user password
+
+# Logout from current user
+/home/username:~$ exit
+```
+
+### Delete the Account & Home Directory
+```
+/home/username:~$ sudo deluser --remove-home username
+[sudo: authenticate] Password:
+```
 
 [Back to README.md](README.md)
