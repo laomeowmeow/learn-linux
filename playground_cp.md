@@ -34,6 +34,33 @@ In this file, we will learn how to copy file or directory without remove origina
 -rw-r--r--  1 username group    0 Dec 23 16:06 ..
 -rw-r--r--  1 username group    0 Dec 23 16:06 origin_file.txt
 ```
+**Copy all files to other location**
+```
+# 1. Create two directories
+# 2. Create two file in myParentDirectory
+/home/username:~$ mkdir myParentDirectory mySecondDirectory
+/home/username:~$ touch myParentDirectory/sample_{1..2}.txt
+/home/username:~$ ls -la && ls -la myParentDirectory
+
+# Output
+drwxrwxr-x  2 username group 4096 Dec 24 09:30 myParentDirectory
+drwxrwxr-x  2 username group 4096 Dec 24 09:30 mySecondDirectory
+
+drwxrwxr-x  2 username group 4096 Dec 24 09:31 .
+drwxr-x--- 30 username group 4096 Dec 24 09:30 ..
+-rw-rw-r--  1 username group    0 Dec 24 09:31 sample_1.txt
+-rw-rw-r--  1 username group    0 Dec 24 09:31 sample_2.txt
+
+# 3. Practice copy all files to mySecondDirectory
+/home/username:~$ cp myParentDirectory/* mySecondDirectory/
+
+# Output - mySecondDirectory
+drwxrwxr-x  2 username group 4096 Dec 24 09:35 .
+drwxr-x--- 30 username group 4096 Dec 24 09:30 ..
+-rw-rw-r--  1 username group    0 Dec 24 09:35 sample_1.txt
+-rw-rw-r--  1 username group    0 Dec 24 09:35 sample_2.txt
+
+```
 
 # Try to use -i interactive, prompts before overwriting an existing destination file 
 ```
@@ -41,5 +68,6 @@ In this file, we will learn how to copy file or directory without remove origina
 # If file already existed, will prompt to ask overwrite
 cp: overwrite 'duplicated_file.txt'?
 ```
+<mark>You can learn more about the cp command by reading the manual with this command: man cp</mark>
 
 [Back to Basic Commands](basic_commands.md)
