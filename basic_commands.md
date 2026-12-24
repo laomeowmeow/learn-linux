@@ -12,7 +12,10 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | rmdir and rm <name> | Remove file/ directory or deletes an empty directory - [Remove directory Playground](playground_rmdir.md) |
 | touch and rm | Create a new file - [Create & Remove file Playground](playground_touch.md) |
 | cp | Copy command duplicates files and directories from a source location to a destination without removing the original - [Copy file or directory Playground](playground_cp.md) |
+| mv | Moves or renames a file or directory - [Move or rename file or directory Playground](playground_mv.md) |
 | cat | View contents in terminal - [Cat Playground](playground_cat.md) |
+| sudo | Run command with administrator privilage |
+| 
 
 ### A playground with sample Linux commands and outputs
 ```
