@@ -1,0 +1,2 @@
+# Bash shell Scripting & Functions
+A Bash script is a plain-text file containing a sequence of Linux commands that run automatically, and a function is a reusable block of code inside that script that performs a specific task. In a working environment, being able to write Bash scripts helps you reuse functions and automate processes to manage your servers and systems
