@@ -70,4 +70,30 @@ username@computer-name:~$ echo "$message"
 Hello World
 ```
 
+Use Curly Braces, wrap the variable in {}
+```
+env="prod"
+
+# Wrong: Linux looks for a variable named $env_backup
+echo "$env_backup"       # Output: (blank)
+
+# Right: Curly braces isolate the variable name
+echo "${env}_backup"     # Output: prod_backup
+```
+
+### Use declare and unset
+**declare** is a Bash built-in that only shows and manages variables inside your current shell session
+
+**unset** completely deletes a variable (or function) from your current shell's memory
+
+```
+# Shows your current shell's memory
+username@computer-name:~$ declare -p
+```
+
+```
+# Remove variable
+username@computer-name:~$ unset <variable name>
+```
+
 [Back to README.md](README.md)
