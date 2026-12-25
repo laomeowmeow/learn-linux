@@ -21,30 +21,30 @@ This repository contains a cheat sheet of essential Linux commands and their use
 ### A playground with sample Linux commands and outputs
 ```
 # Use command: pwd
-/home/username:~$ pwd
+username@computer-name:~$ pwd
 # Output
 /home/username
 ```
 ```
 # Use command: whoami
-/home/username:~$ whoami
+username@computer-name:~$ whoami
 # Output
 username
 ```
 ```
 # Use command: ls
-/home/username:~$ ls
+username@computer-name:~$ ls
 # Output directories or files that in the /home/username
 projects  tutorials
 
 # Use command: ls -la
-/home/username:~$ ls -la
+username@computer-name:~$ ls -la
 drwxr-xr-x  4 username username 4096 Dec 19 16:10 projects
 drwxr-xr-x  3 username username 4096 Dec 21 22:16 tutorials
 
 # Use ls or ls -la followed by a directory name: ls -la <directory name>
 # This speeds up navigating to a directory and listing its contents
-/home/username:~$ ls -la projects
+username@computer-name:~$ ls -la projects
 
 # Output
 drwxr-xr-x  8 username username 4096 Dec 18 19:56 nextjs_project
@@ -53,25 +53,25 @@ drwxr-xr-x  8 username username 4096 Dec 18 19:56 nextjs_project
 ```
 # Use command: ls -la | less
 # View output one page at a time with less and scroll to the end
-/home/username:~$ ls -la | less
+username@computer-name:~$ ls -la | less
 ```
 <mark>Please review LINUX_FILE_SYSTEM_PERMISSION.md to better understand Linux filesystem permissions</mark>
 
 ```
 # Use command: cd
-/home/username:~$ cd projects
+username@computer-name:~$ cd projects
 # Output
-/home/username:~/projects$
+username@computer-name:~/projects$
 
 # Use command: cd ..
-/home/username:~/projects$ cd ..
+username@computer-name:~/projects$ cd ..
 # Output
-/home/username:~$
+username@computer-name:~$
 
 # Use command: cd ~
-/home/username:~/projects$ cd ~ # instead of use cd /home/username
+username@computer-name:~/projects$ cd ~ # instead of use cd /home/username
 # Output
-/home/username:~$
+username@computer-name:~$
 ```
 
 [Back to README.md](README.md)

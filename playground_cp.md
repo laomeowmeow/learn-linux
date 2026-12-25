@@ -10,13 +10,13 @@ In this file, we will learn how to copy file or directory without remove origina
 # Here, I will introduce the concept of combining commands, which lets you combine and execute two or more commands in a single line.
 
 # 1. Create a sample text file and name it as origin_file.txt to practice and use list command to verify file is created
-/home/username:~$ touch origin_file.txt && ls -la
+username@computer-name:~$ touch origin_file.txt && ls -la
 
 # Output
 -rw-r--r--  1 username group    0 Dec 23 16:04 origin_file.txt
 
 # 2. Copy and duplicate file
-/home/username:~$ cp origin_file.txt duplicated_file.txt && ls -la
+username@computer-name:~$ cp origin_file.txt duplicated_file.txt && ls -la
 
 # Output
 -rw-r--r--  1 username group    0 Dec 23 16:04 origin_file.txt
@@ -27,7 +27,7 @@ In this file, we will learn how to copy file or directory without remove origina
 ```
 # Use command: cp <origin_file> location2/<filename>
 # Note that this command does not copy to location that not exist
-/home/username:~$ cp origin_file.txt location2/origin_file.txt && ls -la location2
+username@computer-name:~$ cp origin_file.txt location2/origin_file.txt && ls -la location2
 
 # Output
 -rw-r--r--  1 username group    0 Dec 23 16:05 .
@@ -38,9 +38,9 @@ In this file, we will learn how to copy file or directory without remove origina
 ```
 # 1. Create two directories
 # 2. Create two file in myParentDirectory
-/home/username:~$ mkdir myParentDirectory mySecondDirectory
-/home/username:~$ touch myParentDirectory/sample_{1..2}.txt
-/home/username:~$ ls -la && ls -la myParentDirectory
+username@computer-name:~$ mkdir myParentDirectory mySecondDirectory
+username@computer-name:~$ touch myParentDirectory/sample_{1..2}.txt
+username@computer-name:~$ ls -la && ls -la myParentDirectory
 
 # Output
 drwxrwxr-x  2 username group 4096 Dec 24 09:30 myParentDirectory
@@ -52,7 +52,7 @@ drwxr-x--- 30 username group 4096 Dec 24 09:30 ..
 -rw-rw-r--  1 username group    0 Dec 24 09:31 sample_2.txt
 
 # 3. Practice copy all files to mySecondDirectory
-/home/username:~$ cp myParentDirectory/* mySecondDirectory/
+username@computer-name:~$ cp myParentDirectory/* mySecondDirectory/
 
 # Output - mySecondDirectory
 drwxrwxr-x  2 username group 4096 Dec 24 09:35 .
@@ -64,7 +64,7 @@ drwxr-x--- 30 username group 4096 Dec 24 09:30 ..
 
 # Try to use -i interactive, prompts before overwriting an existing destination file 
 ```
-/home/username:~$ cp -i origin_file.txt duplicated_file.txt
+username@computer-name:~$ cp -i origin_file.txt duplicated_file.txt
 # If file already existed, will prompt to ask overwrite
 cp: overwrite 'duplicated_file.txt'?
 ```

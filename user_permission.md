@@ -22,7 +22,7 @@ Linux is a multi-user system where every account, background service, and runnin
 
 ### Use command: group
 ```
-/home/username:~$ Group
+username@computer-name:~$ Group
 Output:
 group_name adm cdrom sudo dip plugdev users
 ```
@@ -31,13 +31,13 @@ group_name adm cdrom sudo dip plugdev users
 ```
 # Who is the current user? 
 # Seeing a `$` at the end of your prompt confirms you are logged in as a regular
-/home/username:~$ whoami
+username@computer-name:~$ whoami
 
 # Output:
 <your username>
 
 # Read your id
-/home/username:~$ id
+username@computer-name:~$ id
 
 # Output:
 uid=1000(username) gid=1000(username) groups=1000(group_name),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users)
@@ -61,7 +61,7 @@ uid=1000(username) gid=1000(username) groups=1000(group_name),4(adm),24(cdrom),2
 ```
 # Use command: sudo adduser <username>
 # We need administrator privileges to add a user, so we use the sudo command
-/home/username:~$ sudo adduser newuser # newuser is username to create
+username@computer-name:~$ sudo adduser newuser # newuser is username to create
 
 # Return prompt: enter administrator password:
 [sudo: authenticate] Password:
@@ -98,22 +98,22 @@ Enter the new value, or press ENTER for the default
 Is the information correct? [Y/n]
 
 # Verify account creation: Run ls /home to confirm the new user's directory exists (accessing its contents requires sudo or switching to that user)
-/home/username:~$ ls -la /home
+username@computer-name:~$ ls -la /home
 ```
 
 ### How to login? 
 ```
 # Use command: su - <username>
-/home/username:~$ sudo - username
+username@computer-name:~$ sudo - username
 # Enter user password
 
 # Logout from current user
-/home/username:~$ exit
+username@computer-name:~$ exit
 ```
 
 ### Delete the Account & Home Directory
 ```
-/home/username:~$ sudo deluser --remove-home username
+username@computer-name:~$ sudo deluser --remove-home username
 [sudo: authenticate] Password:
 ```
 

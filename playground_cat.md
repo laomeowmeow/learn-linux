@@ -6,18 +6,18 @@ Not an actual cat—the cat (concatenate) command reads files sequentially and p
 **Display contents in Terminal**
 ```
 # To display contents in the file
-/home/username:~$ cat myParentDirectory/sample_1.txt
+username@computer-name:~$ cat myParentDirectory/sample_1.txt
 
 # To display contents in the file with line number
-/home/username:~$ cat -n myParentDirectory/sample_1.txt
+username@computer-name:~$ cat -n myParentDirectory/sample_1.txt
 
 # To display back to back contents from two files
-/home/username:~$ cat myParentDirectory/sample_1.txt myParentDirectory/sample_2.txt 
+username@computer-name:~$ cat myParentDirectory/sample_1.txt myParentDirectory/sample_2.txt 
 ```
 
 **Use the grep command to search for a keyword in a file**
 ```
-/home/username:~$ cat myParentDirectory/sample_1.txt | grep "amet"
+username@computer-name:~$ cat myParentDirectory/sample_1.txt | grep "amet"
 
 ```
 
