@@ -157,6 +157,7 @@ username@computer-name:~$ echo $password
 Conditionals are one of the most useful things to learn in Bash scripting. Normally, a script just runs commands blindly from top to bottom. Conditionals give your script a "brain" to check a situation first—for example, seeing if a folder already exists—and then pick the right action based on the answer
 
 ### Comparison Operators Cheat Sheet
+
 | Meaning | Symbol Operator | Character Operator |
 | --- | --- |
 | Equal | == | -eq |
