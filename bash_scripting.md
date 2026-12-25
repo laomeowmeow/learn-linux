@@ -3,16 +3,20 @@
 # Bash shell Scripting & Functions
 A Bash script is a plain-text file containing a sequence of Linux commands that run automatically, and a function is a reusable block of code inside that script that performs a specific task. In a working environment, being able to write Bash scripts helps you reuse functions and automate processes to manage your servers and systems
 
+Tip: Mastering scripting and functions here gives you a strong foundation that makes learning any programming language much faster.
+
 ## Topic
 * [Learn Variable](#Learn-Variable)
 * [Use declare and unset](#use-declare-and-unset)
 * [Learn Arguments and User Input](#Learn-Arguments-and-User-Input)
 * [Conditionals](#Conditionals)
+* [Loops](#loops)
 
 ## Learn Variable
 A variable is a named storage location in memory that holds a value—such as a path, number, string, or flag—that can be read, updated, or passed to commands and scripts
 
-Think of a variable as a container that stores your data. When you need to use it, instead of repeatedly rewriting a long string of characters, you just call it to reuse it
+Think of a variable as a container that stores
+ your data. When you need to use it, instead of repeatedly rewriting a long string of characters, you just call it to reuse it
 
 ### Playground with variable
 Define a variable and store in the memory and call the stored data to print on Terminal
@@ -175,7 +179,7 @@ Conditionals are one of the most useful things to learn in Bash scripting. Norma
 - Strings, files, patterns & test flags (==, !=, -f, -d, -z, =~) → [[ ... ]]
 - (Note: [[ ... ]] also supports numeric flags like -eq and -ge, though (( ... )) is usually cleaner for math.)
 
-### if statement - Example with Math or Numbers Only
+### Use if statement - Example with Math or Numbers Only
 ```
 username@computer-name:~$ my_age=20
 username@computer-name:~$ echo $my_age
@@ -186,7 +190,7 @@ username@computer-name:~$ if (( "$my_age" > 18 )); then echo "Access granted"; f
 Access granted
 ```
 
-### if statement - Example with String
+### Use if statement - Example with String
 ```
 username@computer-name:~$ my_name="John"
 username@computer-name:~$ echo $my_name
@@ -197,7 +201,7 @@ username@computer-name:~$ if [[ "$my_name" != "" ]]; then echo "He is $my_name";
 He is John
 ```
 
-### if ... else statement example
+### Use if ... else statement example
 
 ```
 username@computer-name:~$ count=0 && echo $count
@@ -213,11 +217,36 @@ username@computer-name:~$ if [ "$count" -ne 5 ]; then echo "Not Five"; else echo
 Hooray! you got it right!
 ```
 
-### if ... elif ... else statement example
+### Use if ... elif ... else statement example
 
 ```
 username@computer-name:~$ if [ "$count" -eq 5 ]; then echo "Hooray! You got it right!"; elif [ "$count" -lt 5 ]; then echo "Too low"; else echo "Too high"; fi
 Too low
 ```
+
+### Use case
+Use case when checking one value against multiple fixed patterns
+
+<mark>If you have been following my learning path, you have always seen username@computer-name:~$. I originally included it to simulate a real terminal session. From this point forward in the documentation, I will remove the prompt and show only the commands.</mark>
+
+```
+# Create variable
+choice="start"
+
+# Use case example
+case "$choice" in
+  start) echo "Starting..." ;;
+  stop)  echo "Stopping..." ;;
+  *)     echo "Unknown option" ;;
+esac
+```
+
+## Loops
+A loop in Linux Bash scripting is a control structure that repeats a block of commands automatically until a specific condition is met or every item in a list has been processed
+
+* for loops: iterating over lists, globs (*.log), or ranges
+* while loops: reading files line-by-line (while IFS= read -r line) or polling until a condition changes
+* until loops: running until a command succeeds
+* Loop controls: break and continue
 
 [Back to README.md](README.md)
