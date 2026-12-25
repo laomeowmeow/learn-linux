@@ -292,4 +292,16 @@ Step-by-Step Breakdown
 4. for user in ...; do echo "$user"; done
 	• Loops through those 5 usernames one by one, temporarily storing each name in the user variable and printing it with echo "$user".
 
+### Globbing (Files & Directories)
+Globbing is pathname expansion (or wildcard matching)
+```
+# Navigate to the directory
+cd /var/log
+
+for file in *.log; do
+  [ -e "$file" ] || continue   # handles "no matching files" safely
+  echo "Processing $file"
+done
+```
+
 [Back to README.md](README.md)
