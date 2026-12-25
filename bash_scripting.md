@@ -186,5 +186,4 @@ username@computer-name:~$ if (( "$my_age" > 18 )); then echo "Access granted"; f
 Access granted
 ```
 
-
 [Back to README.md](README.md)
