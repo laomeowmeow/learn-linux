@@ -249,4 +249,16 @@ A loop in Linux Bash scripting is a control structure that repeats a block of co
 * until loops: running until a command succeeds
 * Loop controls: break and continue
 
+Basic Loop 
+```
+for fruit in Apple Banana Cherry; do
+  echo "I like $fruit"
+done
+
+# Output:
+I like Apple
+I like Banana
+I like Cherry
+```
+
 [Back to README.md](README.md)
