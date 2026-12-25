@@ -264,12 +264,32 @@ I like Cherry
 ### Looping Over Variables and Command Output
 ```
 # Create variable
-items="Hassan Muttu Alex"
+names="Hassan Muttu Alex"
 
-# Looping example
-for item in $items; do
-  echo "$item"
+# Looping with variable list
+for name in $names; do
+  echo "$name"
 done
 ```
+
+```
+# Looping with Command substitution
+for user in $(cut -d: -f1 /etc/passwd | head -n 5); do
+  echo "$user"
+done
+```
+Explanation for the Command substitution
+
+Step-by-Step Breakdown
+1. cut -d: -f1 /etc/passwd
+	• /etc/passwd stores system user account details separated by colons (:), such as root:x:0:0:root:/root:/bin/bash.
+	• -d: sets the delimiter (separator) to a colon (:).
+	• -f1 grabs only the 1st field (the username) from every line.
+2. | head -n 5
+	• The pipe (|) sends that list of usernames to head -n 5, which keeps only the first 5 lines (typically system accounts like root, daemon, bin, sys, sync).
+3. $( ... ) (Command Substitution)
+	• Runs the pipeline inside the parentheses first and feeds its output list into the for loop.
+4. for user in ...; do echo "$user"; done
+	• Loops through those 5 usernames one by one, temporarily storing each name in the user variable and printing it with echo "$user".
 
 [Back to README.md](README.md)
