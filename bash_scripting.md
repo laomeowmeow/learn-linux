@@ -96,4 +96,55 @@ username@computer-name:~$ declare -p
 username@computer-name:~$ unset <variable name>
 ```
 
+## Arguments & User Input
+### Arguments
+Command-line arguments are values you pass right after the script name when running it from the terminal. Inside the script, Bash automatically assigns these values to numbered variables called positional parameters
+
+### Playground with Argument
+Hope this playground helps you grasp the argument concept
+
+```
+# Use nano (GNU nano - nano, is a lightweight command-line text editor) to create and script file named it "print_user.sh"
+username@computer-name:~$ nano print_user
+
+# Copy this script into the file, then Press Ctrl + x and Y to save the file
+
+#!/bin/bash
+# $1 is a first name argument
+# $2 is a last name argument
+
+firstname="$1"
+lastname="$2"
+
+# print arguments
+echo My name is "$1" "$2"
+
+# Make the script file executable
+username@computer-name:~$ chmod +x print_user.sh
+
+# Execute the print_user.sh with arguments
+# First set command: ./print_user - is execute script
+# Input first argument - "John"
+# Imput second argument - "Doe"
+
+username@computer-name:~$ ./print_user "John" "Doe"
+
+# Output
+My name is John Doe
+```
+
+### User Input
+When you want a script to pause and ask the user a question during execution, use the built-in read command. It waits for the user to type text and press Enter, then saves the response into a variable
+
+### Playground with User Input
+```
+username@computer-name:~$ read -p "Enter your username: " username
+username@computer-name:~$ read -s -p "Enter a password: " password
+username@computer-name:~$ echo "" # Prints a newline after hidden input
+
+username@computer-name:~$ echo "Account ready for user: $username"
+username@computer-name:~$ echo $username
+username@computer-name:~$ echo $password
+```
+
 [Back to README.md](README.md)

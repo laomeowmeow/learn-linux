@@ -14,6 +14,9 @@ This repository contains a cheat sheet of essential Linux commands and their use
 | cp | Copy command duplicates files and directories from a source location to a destination without removing the original - [Copy file or directory Playground](playground_cp.md) |
 | mv | Moves or renames a file or directory - [Move or rename file or directory Playground](playground_mv.md) |
 | cat | View contents in terminal - [Cat Playground](playground_cat.md) |
+| clear | Command to wipes all visible text from your terminal screen or use shortcut: Press Ctrl + l |
+| history-c | Clears the command history stored in your current terminal session's memory |
+| history-w | Overwrites the ~/.bash_history file on disk with your now-empty session memory |
 | sudo | Run command with administrator privilage |
  apt | Debian package manager used to install, update, and remove software (e.g., sudo apt install). We will use apt because our demos and learning materials run on Ubuntu, which is based on Debian. |
 | | |
