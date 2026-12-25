@@ -199,4 +199,25 @@ He is John
 
 ### if ... else statement example
 
+```
+username@computer-name:~$ count=0 && echo $count
+# Output:
+0
+username@computer-name:~$ if [ "$count" -ne 5 ]; then echo "Not Five"; else echo "Hooray! you got it right!"; fi
+# Output:
+Not Five
+# Now change count to 5 and execute the if else statement
+username@computer-name:~$ count=5
+username@computer-name:~$ if [ "$count" -ne 5 ]; then echo "Not Five"; else echo "Hooray! you got it right!"; fi
+# Output:
+Hooray! you got it right!
+```
+
+### if ... elif ... else statement example
+
+```
+username@computer-name:~$ if [ "$count" -eq 5 ]; then echo "Hooray! You got it right!"; elif [ "$count" -lt 5 ]; then echo "Too low"; else echo "Too high"; fi
+Too low
+```
+
 [Back to README.md](README.md)

@@ -81,3 +81,4 @@ Understanding the Linux directory structure is essential for efficient system ma
 * [File system Permission](file_system_permission.md)
 * [Users & Permission](user_permission.md)
 * [Bash Shell Scripting and Functions](bash_scripting.md)
+* [Sample Scripts - coming soon]()
