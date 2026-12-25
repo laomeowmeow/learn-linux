@@ -7,6 +7,7 @@ A Bash script is a plain-text file containing a sequence of Linux commands that 
 * [Learn Variable](#Learn-Variable)
 * [Use declare and unset](#use-declare-and-unset)
 * [Learn Arguments and User Input](#Learn-Arguments-and-User-Input)
+* [Conditionals](#Conditionals)
 
 ## Learn Variable
 A variable is a named storage location in memory that holds a value—such as a path, number, string, or flag—that can be read, updated, or passed to commands and scripts
@@ -151,5 +152,15 @@ username@computer-name:~$ echo "Account ready for user: $username"
 username@computer-name:~$ echo $username
 username@computer-name:~$ echo $password
 ```
+
+## Conditionals
+Conditionals are one of the most useful things to learn in Bash scripting. Normally, a script just runs commands blindly from top to bottom. Conditionals give your script a "brain" to check a situation first—for example, seeing if a folder already exists—and then pick the right action based on the answer
+
+### Comparison Operators Cheat Sheet
+| Meaning | Symbol Operator | Character Operator |
+| --- | --- |
+| Equal | == | -eq |
+| Not equal | != | -ne |
+| | |
 
 [Back to README.md](README.md)
