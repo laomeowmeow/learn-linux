@@ -159,7 +159,7 @@ Conditionals are one of the most useful things to learn in Bash scripting. Norma
 ### Comparison Operators Cheat Sheet
 
 | Meaning | Symbol Operator | Character Operator |
-| --- | --- |
+| --- | --- | --- |
 | Equal | == | -eq |
 | Not equal | != | -ne |
 | | |
