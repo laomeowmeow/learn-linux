@@ -162,6 +162,15 @@ Conditionals are one of the most useful things to learn in Bash scripting. Norma
 | --- | --- | --- |
 | Equal | == | -eq |
 | Not equal | != | -ne |
+| Greater than | > | -gt |
+| Greater or equal | >= | -ge |
+| Less Than | < | -lt |
+| Less or equal | <= | -le |
 | | |
+
+### Bash conditional rules (cheat sheet):
+- Math / numbers (arithmetic operators: ==, !=, >=, <=, >, <) → (( ... ))
+- Strings, files, patterns & test flags (==, !=, -f, -d, -z, =~) → [[ ... ]]
+- (Note: [[ ... ]] also supports numeric flags like -eq and -ge, though (( ... )) is usually cleaner for math.)
 
 [Back to README.md](README.md)
