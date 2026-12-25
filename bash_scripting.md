@@ -3,6 +3,11 @@
 # Bash shell Scripting & Functions
 A Bash script is a plain-text file containing a sequence of Linux commands that run automatically, and a function is a reusable block of code inside that script that performs a specific task. In a working environment, being able to write Bash scripts helps you reuse functions and automate processes to manage your servers and systems
 
+## Topic
+* [Learn Variable](#Learn-Variable)
+* [Use declare and unset](#use-declare-and-unse)
+* [Learn Arguments & User Input](#Learn-Arguments-&-User-Input)
+
 ## Learn Variable
 A variable is a named storage location in memory that holds a value—such as a path, number, string, or flag—that can be read, updated, or passed to commands and scripts
 
@@ -81,7 +86,7 @@ echo "$env_backup"       # Output: (blank)
 echo "${env}_backup"     # Output: prod_backup
 ```
 
-### Use declare and unset
+## Use declare and unset
 **declare** is a Bash built-in that only shows and manages variables inside your current shell session
 
 **unset** completely deletes a variable (or function) from your current shell's memory
@@ -96,7 +101,7 @@ username@computer-name:~$ declare -p
 username@computer-name:~$ unset <variable name>
 ```
 
-## Arguments & User Input
+## Learn Arguments & User Input
 ### Arguments
 Command-line arguments are values you pass right after the script name when running it from the terminal. Inside the script, Bash automatically assigns these values to numbered variables called positional parameters
 
