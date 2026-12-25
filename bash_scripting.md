@@ -5,8 +5,8 @@ A Bash script is a plain-text file containing a sequence of Linux commands that 
 
 ## Topic
 * [Learn Variable](#Learn-Variable)
-* [Use declare and unset](#use-declare-and-unse)
-* [Learn Arguments & User Input](#Learn-Arguments-&-User-Input)
+* [Use declare and unset](#use-declare-and-unset)
+* [Learn Arguments and User Input](#Learn-Arguments-and-User-Input)
 
 ## Learn Variable
 A variable is a named storage location in memory that holds a value—such as a path, number, string, or flag—that can be read, updated, or passed to commands and scripts
@@ -101,7 +101,7 @@ username@computer-name:~$ declare -p
 username@computer-name:~$ unset <variable name>
 ```
 
-## Learn Arguments & User Input
+## Learn Arguments and User Input
 ### Arguments
 Command-line arguments are values you pass right after the script name when running it from the terminal. Inside the script, Bash automatically assigns these values to numbered variables called positional parameters
 
