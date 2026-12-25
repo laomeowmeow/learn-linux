@@ -13,12 +13,12 @@ A variable is a named storage location in memory that holds a value—such as a 
 
 Think of a variable as a container that stores your data. When you need to use it, instead of repeatedly rewriting a long string of characters, you just call it to reuse it
 
-### Playground with varriable
+### Playground with variable
 Define a variable and store in the memory and call the stored data to print on Terminal
 ```
 /home/username:~$ my_first_variable="Hello World"
 
-# Use echo command to print stored varaible
+# Use echo command to print stored variable
 /home/username:~$ echo $my_first_variable
 
 Expected output:
