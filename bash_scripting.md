@@ -175,7 +175,7 @@ Conditionals are one of the most useful things to learn in Bash scripting. Norma
 - Strings, files, patterns & test flags (==, !=, -f, -d, -z, =~) → [[ ... ]]
 - (Note: [[ ... ]] also supports numeric flags like -eq and -ge, though (( ... )) is usually cleaner for math.)
 
-### If statement - Example with Math or Numbers Only
+### if statement - Example with Math or Numbers Only
 ```
 username@computer-name:~$ my_age=20
 username@computer-name:~$ echo $my_age
@@ -186,7 +186,7 @@ username@computer-name:~$ if (( "$my_age" > 18 )); then echo "Access granted"; f
 Access granted
 ```
 
-### If statement - Example with String
+### if statement - Example with String
 ```
 username@computer-name:~$ my_name="John"
 username@computer-name:~$ echo $my_name
@@ -196,5 +196,7 @@ username@computer-name:~$ if [[ "$my_name" != "" ]]; then echo "He is $my_name";
 # Output:
 He is John
 ```
+
+### if ... else statement example
 
 [Back to README.md](README.md)
