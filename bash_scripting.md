@@ -166,11 +166,25 @@ Conditionals are one of the most useful things to learn in Bash scripting. Norma
 | Greater or equal | >= | -ge |
 | Less Than | < | -lt |
 | Less or equal | <= | -le |
+| AND, Match both conditions are true | `&&` | -a older syntax |
+| OR (Either check can pass) | `\|\|` | `-o` (older syntax) |
 | | |
 
 ### Bash conditional rules (cheat sheet):
 - Math / numbers (arithmetic operators: ==, !=, >=, <=, >, <) → (( ... ))
 - Strings, files, patterns & test flags (==, !=, -f, -d, -z, =~) → [[ ... ]]
 - (Note: [[ ... ]] also supports numeric flags like -eq and -ge, though (( ... )) is usually cleaner for math.)
+
+### Example with Math or Numbers Only
+```
+username@computer-name:~$ my_age=20
+username@computer-name:~$ echo $my_age
+20
+username@computer-name:~$ if (( "$my_age" > 18 )); then echo "Access granted"; fi
+
+# Output:
+Access granted
+```
+
 
 [Back to README.md](README.md)
