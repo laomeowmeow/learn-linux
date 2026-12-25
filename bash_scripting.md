@@ -261,7 +261,7 @@ I like Banana
 I like Cherry
 ```
 
-### Looping Over Varaibles and Command Output
+### Looping Over Variables and Command Output
 ```
 # Create variable
 items="Hassan Muttu Alex"
