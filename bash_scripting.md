@@ -429,6 +429,7 @@ Redirection, pipes, and command substitution are how Bash connects commands toge
 | >> | Append stdout to a file | `date >> file.txt && ls -la \| less >> file.txt` | This command appends the current date and time to file.txt, and if that succeeds, runs ls -la through less and appends the file list to the same file |
 | < | Feeds the file through stdin | sort < file.txt | It takes the contents of file.txt, feeds them into sort, and prints the sorted list on screen without changing the file |
 | 2> | Redirect stderr to a file | find /ect -name "*.conf" 2> errors.txt | Redirect stderr to a file | `find /ect -name "*.conf" 2> errors.txt` | his command demonstrates what happens when find cannot locate the /ect directory and saves the error message to errors.txt |
+| 2>/dev/null | to discard error message | rm missing.txt 2>/dev/null > errors.txt | Tries to delete missing.txt and redirects any error messages (stderr, fd 2) into errors.txt instead of printing them to the terminal |
 | | | |
 
 
