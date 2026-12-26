@@ -12,7 +12,7 @@ Tip: Mastering scripting and functions here gives you a strong foundation that m
 * [Conditionals](#Conditionals)
 * [Loops](#loops)
 * [Arrays & Strings](#Arrays-and-Strings)
-* [Redirection, Pipes, and Command Substitution](#Redirection,-Pipes,-and-Command-Substitution)
+* [Redirection, Pipes, and Command Substitution](#Redirection-Pipes-and-Command-Substitution)
 
 ## Learn Variable
 A variable is a named storage location in memory that holds a value—such as a path, number, string, or flag—that can be read, updated, or passed to commands and scripts
