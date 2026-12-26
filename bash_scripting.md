@@ -414,5 +414,22 @@ done
 ```
 
 ## Redirection, Pipes, and Command Substitution
+Redirection, pipes, and command substitution are how Bash connects commands together
+
+### File Descriptors & Redirection
+- 0 (stdin): Standard input (keyboard by default)
+- 1 (stdout): Standard output (normal results)
+- 2 (stderr): Standard error (error/warning messages)
+
+### Common operators
+
+| Syntax | Purpose | Playground | Explanation |
+| --- | --- | --- | --- |
+| > | Overwrite stdout (Standard output) to file | ip a > my_ip_address.txt | This uses the ip a command to print your network details and writes them into the file. It is described as "overwriting" because the > operator replaces any existing content inside the file |
+| >> | Append stdout to a file | `date >> file.txt && ls -la \| less >> file.txt` | This command appends the current date and time to file.txt, and if that succeeds, runs ls -la through less and appends the file list to the same file |
+| < | Feeds the file through stdin | sort < file.txt | It takes the contents of file.txt, feeds them into sort, and prints the sorted list on screen without changing the file |
+| 2> | Redirect stderr to a file | find /ect -name "*.conf" 2> errors.txt | Redirect stderr to a file | `find /ect -name "*.conf" 2> errors.txt` | his command demonstrates what happens when find cannot locate the /ect directory and saves the error message to errors.txt |
+| | | |
+
 
 [Back to README.md](README.md)
