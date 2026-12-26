@@ -382,4 +382,6 @@ echo "${fruits[3]}"  # Output: Cherry
 
 ```
 
-[Back to README.md](README.md)
+[Back to README.md](README.md) 
+
+[Back to Top](#Bash-shell-Scripting-&-Functions)
