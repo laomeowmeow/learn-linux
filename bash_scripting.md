@@ -11,6 +11,7 @@ Tip: Mastering scripting and functions here gives you a strong foundation that m
 * [Learn Arguments and User Input](#Learn-Arguments-and-User-Input)
 * [Conditionals](#Conditionals)
 * [Loops](#loops)
+* [Arrays & Strings](#Arrays-and-Strings)
 
 ## Learn Variable
 A variable is a named storage location in memory that holds a value—such as a path, number, string, or flag—that can be read, updated, or passed to commands and scripts
@@ -309,6 +310,76 @@ done
 for i in {1..5}; do
   echo "Sequence $i"
 done
+```
+
+### Classic Loop
+Familiar if you’ve seen C, Java, or JavaScript
+```
+for ((i = 0; i < 5; i++)); do
+  echo "Index: $i"
+done
+```
+
+### Looping Over Script Arguments
+Earlier, we created a script file and passed arguments to it when running it. Now, let's combine that technique with loops to process multiple arguments at once
+
+```
+# Create a script file with nano 
+nano loop_arg.sh
+
+# Copy this script to shell file
+for arg; do
+  echo "Arg: $arg"
+done
+
+# Make the file executable
+chmod +x loop_arg.sh
+
+# Execute the file with argument
+./loop_arg.sh my_argument
+
+# Output:
+Arg: my_argument
+```
+
+### Loop Control and Saving Output
+```
+# Execute this loop script and use cat to print the output.txt file
+for i in {1..3}; do
+  echo "Line $i"
+done > output.txt
+
+# Use cat command
+cat output.txt
+```
+
+## Arrays and Strings
+Once you get comfortable with arrays and strings, your Bash scripts start working like real programs. In a real working environment, you will rely on them to hold lists of files, extract parts of file paths, and set safe default values so your scripts don't break
+
+### Indexed Arrays
+In Bash, arrays are zero-indexed, meaning counting always starts at 0, and you read a specific item using ${array_name[index]}
+
+```
+# Create array variables
+fruits=("Apple" "Banana" "Cherry") 
+
+# Get an item by its array index
+echo "${fruits[0]}"   # Output: Apple
+echo "${fruits[1]}"   # Output: Banana
+echo "${fruits[2]}"   # Output: Cherry
+```
+
+### Custom / Sparse Array 
+```
+# Create array with custom index
+fruits=([0]="Apple" [1]="Banana" [3]="Cherry")
+
+# Get an item by its array index
+echo "${fruits[0]}"  # Output: Apple
+echo "${fruits[1]}"  # Output: Banana
+echo "${fruits[2]}"  # Output: (empty, because index 2 was skipped)
+echo "${fruits[3]}"  # Output: Cherry
+
 ```
 
 [Back to README.md](README.md)
