@@ -304,4 +304,11 @@ for file in *.log; do
 done
 ```
 
+### Brace Ranges (Number & Letter Sequences)
+```
+for i in {1..5}; do
+  echo "Sequence $i"
+done
+```
+
 [Back to README.md](README.md)
