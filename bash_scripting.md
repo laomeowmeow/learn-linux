@@ -12,6 +12,7 @@ Tip: Mastering scripting and functions here gives you a strong foundation that m
 * [Conditionals](#Conditionals)
 * [Loops](#loops)
 * [Arrays & Strings](#Arrays-and-Strings)
+* [Redirection, Pipes, and Command Substitution](#Redirection,-Pipes,-and-Command-Substitution)
 
 ## Learn Variable
 A variable is a named storage location in memory that holds a value—such as a path, number, string, or flag—that can be read, updated, or passed to commands and scripts
@@ -353,7 +354,7 @@ done > output.txt
 cat output.txt
 ```
 
-## Arrays and Strings
+## Arrays
 Once you get comfortable with arrays and strings, your Bash scripts start working like real programs. In a real working environment, you will rely on them to hold lists of files, extract parts of file paths, and set safe default values so your scripts don't break
 
 ### Indexed Arrays
@@ -411,5 +412,7 @@ for name in "${keys[@]}"; do
   echo "$name -> ${names[$name]}"
 done
 ```
+
+## Redirection, Pipes, and Command Substitution
 
 [Back to README.md](README.md)
