@@ -382,6 +382,34 @@ echo "${fruits[3]}"  # Output: Cherry
 
 ```
 
-[Back to README.md](README.md) 
+### Adding, updating, and looping
+```
+fruits+=("Mango")        # Append
+fruits[1]="Blueberry"    # Replace index 1
 
-[Back to Top](#Bash-shell-Scripting-&-Functions)
+for fruit in "${fruits[@]}"; do
+  echo "I like $fruit"
+done
+```
+
+### Associative Arrays (Key–Value Maps)
+Associative arrays let you look up values by name instead of index
+
+```
+declare -A names=(
+  [person1]=Hassan
+  [person2]=Muttu
+  [person3]=Alex
+)
+keys=(person1 person2 person3)
+
+echo "${names[person1]}"
+echo "${names[person2]}"
+echo "${names[person3]}"
+
+for name in "${keys[@]}"; do
+  echo "$name -> ${names[$name]}"
+done
+```
+
+[Back to README.md](README.md)
