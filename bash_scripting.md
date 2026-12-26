@@ -392,7 +392,7 @@ for fruit in "${fruits[@]}"; do
 done
 ```
 
-### Associative Arrays (Key–Value Maps)
+### Associative Arrays (Key-Value Maps)
 Associative arrays let you look up values by name instead of index
 
 ```
