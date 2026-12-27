@@ -430,7 +430,41 @@ Redirection, pipes, and command substitution are how Bash connects commands toge
 | < | Feeds the file through stdin | sort < file.txt | It takes the contents of file.txt, feeds them into sort, and prints the sorted list on screen without changing the file |
 | 2> | Redirect stderr to a file | find /ect -name "*.conf" 2> errors.txt | Redirect stderr to a file | `find /ect -name "*.conf" 2> errors.txt` | his command demonstrates what happens when find cannot locate the /ect directory and saves the error message to errors.txt |
 | 2>/dev/null | to discard error message | rm missing.txt 2>/dev/null > errors.txt | Tries to delete missing.txt and redirects any error messages (stderr, fd 2) into errors.txt instead of printing them to the terminal |
+| &> | Redirect both stdout and stderr | ./backup.sh &> all.log | ./backup.sh &> all.log runs the backup.sh script and saves both normal output (stdout) and error messages (stderr) into all.log (overwriting all.log if it already exists) |
+| 2>&1 | Send stderr wherever stdout goes | ./backup.sh > out.log 2>&1 | Runs backup.sh and saves both standard output and errors to out.log |
 | | | |
+
+### Use Here Document (<<EOF) combined with output redirection (>)
+```
+# Multi-line text fed into a command
+cat <<EOF > hello_file.txt
+Hello World
+Hello Kitty
+EOF
+
+# cat hello_file.txt
+```
+
+### Use a Here String (`<<<`) to feed a string directly into `read` and split it into variables
+```
+line="alice:1001:1001:/home/alice:/bin/bash"
+IFS=':' read -r username uid gid home shell <<< "$line"
+echo "$username uses $shell"
+```
+
+### Use Pipes (|)
+A pipe connects the stdout of one command directly to the stdin of the next
+```
+cut -d: -f7 /etc/passwd | sort | uniq
+```
+
+### Command Substitution ($(...))
+Command substitution lets you run a command and save its output inside a variable, or drop it straight into another command
+```
+now=$(date "+%Y-%m-%d %H:%M:%S")
+user_count=$(wc -l < /etc/passwd)
+echo "Report generated at $now ($user_count entries)"
+```
 
 
 [Back to README.md](README.md)
