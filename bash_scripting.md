@@ -13,6 +13,7 @@ Tip: Mastering scripting and functions here gives you a strong foundation that m
 * [Loops](#loops)
 * [Arrays & Strings](#Arrays-and-Strings)
 * [Redirection, Pipes, and Command Substitution](#Redirection-Pipes-and-Command-Substitution)
+* [Functions and Variable Scope](#Functions-and-Variable-Scope)
 
 ## Learn Variable
 A variable is a named storage location in memory that holds a value—such as a path, number, string, or flag—that can be read, updated, or passed to commands and scripts
@@ -466,5 +467,27 @@ user_count=$(wc -l < /etc/passwd)
 echo "Report generated at $now ($user_count entries)"
 ```
 
+### Functions and Variable Scope
+Practical sample of a Bash function using local variables
+```
+# Understand the syntax used to define a function in Bash
+function_name(){
+    ...
+}
+```
+
+```
+# Practical sample of a Bash function using local variables
+function_name() {
+  local str1="$1"
+  local str2="$2"
+
+  echo "First argument: $str1"
+  echo "Second argument: $str2"
+}
+
+# Calling the function (no parentheses here either):
+function_name "hello" "world"
+```
 
 [Back to README.md](README.md)
