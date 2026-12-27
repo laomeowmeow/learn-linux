@@ -1,5 +1,5 @@
 # Let’s start learning Linux together
-The creator will start with common, basic commands as an introduction. The scripts directory will store sample scripts created for various projects and daily work. Contributions are welcome—feel free to help improve the repo and share your knowledge.
+The creator will start with common, basic commands as an introduction. Contributions are welcome—feel free to help improve the repo and share your knowledge.
 
 ## About the LINUX
 Linux is an open-source, Unix-like operating system kernel originally created by Linus Torvalds in 1991. Widely used across the IT industry today, it is an essential skill that empowers you to grow and stay competitive in your career.
@@ -81,4 +81,3 @@ Understanding the Linux directory structure is essential for efficient system ma
 * [File system Permission](file_system_permission.md)
 * [Users & Permission](user_permission.md)
 * [Bash Shell Scripting and Functions](bash_scripting.md)
-* [Sample Scripts - coming soon]()
